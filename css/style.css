@@ -1,0 +1,2065 @@
+            /*Estilo do Site Yahweh Seguros*/
+/*CONFIGURAÇÃO GERAL*/
+*{
+    margin: 0;   /*Mexe com a fras' Bem vindos...'*/
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color:#2b5220; /*cor do fundo do site*/
+}
+/*CABEÇALHO*/
+.cabecalho{
+    width: 100%;
+    background-color: #2b5220;  /*Rodapé de cima ksks*/
+    border-bottom: 5px solid #64ab48;  
+    padding: 18px 10%;  /*Mexe no quadrado do la de cima - e do lado mexe nas palvras se ela vai pro lado, pro meio */
+}
+/*ORGANIZAÇÃO INTERNA*/
+.container-cabecalho {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 75px; /*Aumenta o texto principal*/
+}
+/*LOGO*/
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    line-height: 1.1;
+}
+.logo-nome {
+    color: #ffffff;   /*Yahweh*/
+    font-size: 30px;
+    font-weight: bolder;
+    letter-spacing: 2px;
+}
+.logo-descricao {
+    color: #ffffff;  /*Seguros*/
+    font-size: 20px;
+    font-weight: bolder;
+    letter-spacing: 4px;
+}
+
+/*MENU*/
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.menu a:hover {
+    color: #64ab48;    /*Quando o mouse passa por cima*/
+}
+
+/*BOTÃO DE COTAÇÃO*/
+.botao-cotacao {
+    background-color: #f4f1e8; /*Botão do solicitar*/
+    color: #2b5220;
+
+    padding: 3px 5px;     /*O primeiro diminui a altura - o segundo a largura */
+    border-radius: 9px;      /*Deixa ele redondo*/
+
+    text-decoration: none;
+    font-size: 14px;  /*Solicitar cotação*/
+    font-weight: bolder;
+
+    transition: 0.1s;
+}
+
+.botao-cotacao:hover {
+    background-color: #a8215c;
+}
+
+/*Seção quem somos*/
+.quem-somos {
+    padding: 90px 5%;
+    background-color: #f4f1e8;
+}
+.container-quem-somos {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+}
+
+/*Texto*/
+.texto-quem-somos {
+    flex: 1;
+}
+.subtitulo {
+    color: #2b5220;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.texto-quem-somos h2 {
+    color: #2b5220;
+    font-size: 60px;
+    margin: 10px 0 20px;
+}
+.texto-quem-somos p {
+    color: #2b5220;
+    font-size: 22px;
+    line-height: 1.8;
+    margin-bottom: 14px;
+}
+.texto-quem-somos h3 {
+    color: #2b5220;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+/*Botão*/
+.botao-quem-somos {
+    display: inline-block;
+    background-color: #2b5220;
+    color: #ffff;
+
+    padding: 25px 35px;
+    margin-top: 10px;
+
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*Imagem*/
+.imagem-quem-somos {
+    flex: 1.2;
+}
+.imagem-quem-somos img {
+    width: 100%;
+    max-width: 1000px;
+    display: block;
+    border-radius: 12px;
+}
+
+/*Seção Seguros para você*/
+.seguros-voce {
+    padding: 100px 9%;
+    background-color: #ffff;
+}
+.container-seguros {
+    max-width: 3000px;
+    margin: 0 auto;
+}
+
+/*Título*/
+.titulo-seguros {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.titulo-seguros span{
+    color: #64ab48;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.titulo-seguros h2 {
+    color: #2b5220;
+    font-size: 55px;
+    line-height: 1.3;
+}
+.titulo-seguros p {
+    color: #333333;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/*Organização dos cards.*/
+.cards-seguros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/*Card individual*/
+.card-seguro {
+    background-color: #f4f1e8;
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-seguro:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+}
+
+/*Imagens*/
+.card-seguro img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+/*Conteúdo*/
+.conteudo-card {
+    padding: 28px;
+}
+.conteudo-card h3 {
+    color:#2b5220;
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+.conteudo-card p {
+    color: #000000;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+/*Botão*/
+.conteudo-card a{
+    display: inline-block;
+    background-color: #2b5220;
+    color: #ffff;
+    padding: 10px 89px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+.conteudo-card a:hover {
+    background-color: #2c862c
+}
+
+/*Seção Seguros para empresas*/
+.seguros-empresas {
+    padding: 80px 5%;
+    background-color: #f7f4f5;
+}
+.container-empresas {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*Título*/
+.titulo-empresas {
+    text-align: center;
+    margin-bottom: 67px;
+}
+.titulo-empresas span {
+    color: #64ab48;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.titulo-empresas h2 {
+    color: #2b5220;
+    font-size: 27px;
+    line-height: 1.4;
+}
+.titulo-empresas p {
+    color: #333333;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+/*Organização dos Cards*/
+.cards-empresas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/*CARD*/
+.card-empresa {
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+
+    transition: transform 0.3s ease;
+}
+.card-empresa:hover {
+    transform: translateY(-6px);
+}
+
+/*Imagens*/
+.card-empresa img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+/*Conteúdo*/
+.conteudo-empresa {
+    padding: 25px;
+}
+.conteudo-empresa h3{
+    color: #2b5220;
+    font-size: 31px;
+    margin-bottom: 25px;
+}
+.conteudo-empresa p{
+    color: #000000;
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 29px;
+}
+
+/*Botão*/
+.conteudo-empresa a {
+    display: inline-block;
+    background-color: #2b5220;
+    color: #ffff;
+    padding: 12px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+.conteudo-empresa a:hover{
+    background-color: #64ab48;
+}
+
+/*Seção Parceiros*/
+.parceiros {
+    padding: 80px 5%;
+    background-color: #ffff;
+}
+.container-parceiros {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*Título*/
+.titulo-parceiros {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.titulo-parceiros span{
+    color: #64ab48;
+    font-size: 35px; /*aumenta a frase 'Nossas parcerias'*/
+    font-weight: bold;
+    letter-spacing: 2px; /*espaçamento das letras*/
+}
+.titulo-parceiros h2 {
+    color: #2b5220;
+    font-size: 30px; /*mexe com a frase 'Seguradoras parceiras'*/
+    font-weight: bold;
+    margin: 15px 0; /*separa a frase se ela tiver muito colada*/
+}
+.titulo-parceiros p {
+    color: #666666;
+    font-size: 19px;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/*Cards*/
+.cards-parceiros {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+}
+
+/*Nome da Seguradora*/
+.logo-parceiro  {
+    color: #2b5220;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/*Descrição*/
+.card-parceiro p {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/*Seção Blog*/
+.blog {
+    padding: 80px 5%;
+    background-color: #f4f1e8;
+}
+.container-blog {
+    text-align: center;
+    margin: 0 auto;
+}
+
+/*Título*/
+.titulo-blog {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.titulo-blog span{
+    color: #64ab48;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.titulo-blog h2 {
+    color:  #2b5220;
+    font-size: 25px;
+    line-height: 1.5;
+    max-width: 850px;
+    margin: 0 auto;
+}
+.titulo-blog p {
+    color: #333333;
+    font-size: 19px;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 0 auto;
+}
+/*Cards do Blog*/
+.cards-blog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+.card-blog {
+    width: calc(50% - 13px);
+    background-color: #f4f1e8;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/*Imagens*/
+.card-blog img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/*Conteúdo*/
+.conteudo-blog {
+    padding: 25px;
+}
+.categoria-blog {
+    color: #64ab48;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.conteudo-blog h3 {
+    color: #2b5220;
+    font-size: 25px;
+    margin: 15px 0;
+}
+.conteudo-blog p{
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/*Links*/
+.conteudo-blog a{
+    color: #2b5220;
+    font-weight: bold;
+    text-decoration: none;
+}
+.conteudo-blog a:hover {
+    color: #64ab48;
+}
+
+/*Seção de Contato*/
+.contato {
+    padding: 80px 5%;
+    background-color: #ffffff;
+}
+.container-contato {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.titulo-contato {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.titulo-contato span {
+    color: #64ab48;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.titulo-contato h2 {
+    color: #2b5220;
+    font-size: 36px;
+    margin: 15px;
+}
+.titulo-contato p {
+    color: #666666;
+    font-size: 18px;
+    line-height: 1.8;
+}
+.conteudo-contato {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    max-width: 4000px;
+    margin: 0 auto;
+}
+.informacoes-contato {
+    flex: 1;
+    background-color: #2b5220 ;
+    color: #000000;
+    padding: 45px;
+    border-radius: 30px;
+}
+.informacoes-contato h3 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #2b5220;
+}
+.informacoes-contato p {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #000000;
+}
+.item-contato {
+    margin-top: 30px;
+}
+.item-contato h4 {
+    color:  #2b5220;
+    font-size: 20px;
+}
+.formulario-contato {
+    flex: 1;
+    background-color: #dcebd3;
+    padding: 40px;
+    border-radius: 20px;
+}
+.formulario-contato h3 {
+    color: #2b5220;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+.formulario-contato form {
+    display: flex;
+    flex-direction: column;
+}
+.formulario-contato label {
+    color: #333333;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.formulario-contato input,
+.formulario-contato select,
+.formulario-contato textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+.formulario-contato textarea {
+    resize: vertical;
+}
+.formulario-contato button {
+    background-color: #2b5220;
+    color: #ffff;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.formulario-contato button:hover {
+    background-color: #64ab48;
+}
+
+/*Cards do Blog*/
+.cards-blog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+.card-blog {
+    width: calc(50% - 13px);
+    background-color: #ffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/*Imagens*/
+.card-blog img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/*Conteúdo*/
+.conteudo-blog {
+    padding: 25px;
+}
+.categoria-blog {
+    color: #64ab48;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.categoria-blog h3 {
+    color: #2b5220;
+    font-size: 21px;
+    margin: 12px 0;
+}
+.container-blog p {
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/*Link*/
+.conteudo-blog a {
+    color: #2b5220;
+    font-weight: bold;
+    text-decoration: none;
+}
+.conteudo-blog a :hover {
+    color: #64ab48;
+}
+
+/*Etapa 11 - Responsividade*/
+/*Tablets*/
+@media (max-width: 900px) {
+    .container-rodape {
+        justify-content: flex-start;
+    }
+    .coluna-rodape {
+        flex: 1 1 40%;
+    }
+    .cards-seguros {
+        justify-content: center;
+    }
+    .card-seguro {
+        width: 45%;
+    }
+    .cards-blog {
+        justify-content: center;
+    }
+}
+
+/*Celulares*/
+@media (max-width: 600px){
+    /*Títulos*/
+    .titulo-contato h2,
+    .titulo-blog h2,
+    .titulo-empresas h2,
+    .titulo-seguros h2 {
+        font-size: 27px;
+    }
+
+    /*Seguros Individuais*/
+    .card-seguro {
+        width: 100%;
+    }
+
+    /*Seguros Empresariais*/
+    .cards-empresas {
+        grid-template-columns: 1fr;
+    }
+    .card-empresa {
+        width: 100%;
+    }
+
+    /*Blog*/
+    .card-blog {
+        width: 100%;
+    }
+
+    /*Contato*/
+    .conteudo-contato {
+        flex-direction: column;
+    }
+    .informacoes-contato,
+    .formulario-contato {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /*Rodapé*/
+    .container-rodape {
+        flex-direction: column;
+        gap: 30px;
+    }
+    .coluna-rodape {
+        width: 100%;
+    }
+
+    /*Espaçamentos*/
+    .contato,
+    .blog,
+    .seguros-voce,
+    .parceiros {
+        padding: 50px 5%;
+    }
+}
+
+/*Botão Flutuante WhatsApp*/
+.botao-whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #25d366;
+    color: #ffffff;
+
+    padding: 20px 28px;
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
+
+    transition: 0.3s;
+}
+
+.botao-whatsapp:hover {
+    background-color: #1da851;
+    transform: scale(1.08);
+}
+
+/*Logotipo da Yahweh*/
+.logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/*Etapa 14 - Melhorias Visuais*/
+/*Botões*/
+.botao-cotacao a,
+.conteudo-card a,
+.formulario-contato button {
+    transition: 0.3s;
+}
+.botao-cotacao :hover,
+.conteudo-card a :hover,
+.conteudo-empresa a :hover,
+.formulario-contato button :hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/*Efeitos dos cards*/
+.card-seguro,
+.card-empresa,
+.card-blog,
+.card-parceiros {
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-seguro:hover,
+.card-empresa:hover,
+.card-blog :hover,
+.card-parceiros :hover {
+    transform:  translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/*Padronização das Imagens*/
+.card-seguro img,
+.card-empresa img,
+.card-blog img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+/*Rolagem Suave*/
+html {
+    scroll-behavior: smooth;
+}
+
+/*Evitar que o cabeçalho cubra as seções*/
+section {
+    scroll-margin-top: 90px;
+}
+
+/*Padrão dos Títulos*/
+.titulo-seguros h2,
+.titulo-empresas h2,
+.titulo-parceiros h2,
+.titulo-blog h2,
+.titulo-contato h2 {
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/*Etapa 16 - Menu para celular*/
+/*Botão do Menu*/
+.botao-menu {
+    display: none;
+    background-color: #2b5220;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/*Configurações para celulares*/
+@media (max-width: 768px) {
+.container-quem-somos {
+    flex-direction: column;
+}
+.imagem-quem-somos img {
+    width: 100%;
+}
+.cards-seguros {
+    flex-wrap: wrap;
+}
+.card-seguro {
+    flex: 1 1 100%;
+}
+.cards-empresas {
+    flex-direction: column;
+}
+.card-empresa {
+    width: 100%;
+    flex: 1 1 100%;
+}
+.cards-blog {
+    flex-direction: column;
+}
+.card-blog {
+    width: 100%;
+}
+.cards-parceiros {
+    flex-direction: column;
+}
+.titulo-empresas span {
+    font-size: 30px;
+}
+.titulo-seguros h2 {
+    font-size: 36px;
+}
+.titulo-contato h2 {
+    font-size: 30px;
+}
+.menu a {
+    color: #000000;
+    font-size: 18px;
+}
+}
+
+/* CABEÇALHO E LOGOTIPO */
+.cabecalho {
+    background-color: #f4f1e8;
+    padding: 18px 5%;
+    border-bottom: 7px solid #64ab48;
+}
+.container-cabecalho {
+    max-width: 2400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 39px;
+}
+.logo img {
+    width: 159px;
+    height: auto;
+    display: block;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 29px;
+    flex-wrap: wrap;
+}
+.menu a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.menu a:hover {
+    color: #64ab48;
+}
+
+/* AJUSTE DA ALTURA DO CABEÇALHO */
+.cabecalho {
+    padding: 10px 5%;
+}
+.logo img {
+    width: 135px;
+    height: auto;
+}
+
+/* AJUSTE DO QUADRADO FALE CONOSCO */
+.informacoes-contato {
+    margin-top: 20px;
+}
+
+/* AUMENTAR TITULO SEGUROS PARA VOCE */
+.titulo-seguros span {
+    font-size: 28px;
+}
+.titulo-seguros h2 {
+    font-size: 45px;
+}
+.titulo-seguros p {
+    font-size: 23px;
+    line-height: 1.7;
+}
+
+/* AUMENTAR TITULO CONTEUDOS */
+.titulo-blog span {
+    font-size: 27px;
+}
+.titulo-blog h2 {
+    font-size: 36px;
+}
+.titulo-blog p {
+    font-size: 22px;
+    line-height: 1.7;
+}
+/* TEXTO BRANCO NO QUADRADO FALE CONOSCO */
+.informacoes-contato {
+    color: #ffffff;
+}
+.informacoes-contato h3 {
+    color: #ffffff;
+    font-size: 32px;
+}
+.informacoes-contato p {
+    color: #ffffff;
+    font-size: 20px;
+}
+.informacoes-contato h4 {
+    color: #ffffff;
+    font-size: 21px;
+}
+
+/* RODAPE YAHWEH SEGUROS */
+footer {
+    background-color: #2b5220;
+    color: #ffffff;
+    padding: 50px 7% 25px;
+}
+.container-rodape {
+    max-width: 1300px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+}
+.coluna-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+footer h3 {
+    color: #ffffff;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+footer h4 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+footer p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.7;
+}
+footer a {
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+footer a:hover {
+    color: #a8d68e;
+}
+footer .direitos-autorais {
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    font-size: 14px;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 768px) {
+.cabecalho {
+    padding: 8px 4%;
+}
+.logo img {
+    width: 110px;
+}
+.informacoes-contato {
+    margin-top: 0;
+}
+.titulo-seguros span {
+    font-size: 22px;
+}
+.titulo-seguros h2 {
+    font-size: 34px;
+}
+.titulo-seguros p {
+    font-size: 17px;
+}
+.titulo-blog span {
+    font-size: 22px;
+}
+.titulo-blog h2 {
+    font-size: 29px;
+}
+.titulo-blog p {
+    font-size: 17px;
+}
+.container-rodape {
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+}
+
+
+/*RODAPÉ - YAHWEH SEGUROS*/
+.rodape {
+    background-color: #2b5220;
+    color: #ffffff;
+    padding: 55px 7% 25px;
+}
+.container-rodape {
+    max-width: 1300px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1.3fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+.coluna-rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+/* Nome da empresa */
+.logo-rodape {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.logo-rodape span {
+    color: #a8d68e;
+}
+
+/* Títulos das colunas */
+.coluna-rodape h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Textos */
+.coluna-rodape p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* Listas */
+.coluna-rodape ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Links */
+.coluna-rodape a {
+    color: #ffffff;
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.coluna-rodape a:hover {
+    color: #a8d68e;
+    padding-left: 5px;
+}
+
+/* Direitos autorais */
+.direitos-rodape {
+    max-width: 1300px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.3);
+
+    text-align: center;
+}
+.direitos-rodape p {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* Rodapé no celular */
+@media (max-width: 768px) {
+.container-rodape {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.logo-rodape {
+    font-size: 25px;
+}
+.coluna-rodape h3 {
+    font-size: 18px;
+}
+.coluna-rodape p,
+.coluna-rodape a {
+    font-size: 14px;
+}
+}
+@media (max-width: 480px) {
+.container-rodape {
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+.rodape {
+    padding: 40px 7% 20px;
+}
+}
+
+/* CENTRALIZAR MENU E ALTERAR COR */
+/* AJUSTAR LOGO E MENU */
+.container-cabecalho {
+    justify-content: flex-start;
+    gap: 45px;
+}
+/* AUMENTAR LOGO DA YAHWEH */
+.logo img {
+    width: 210px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+.menu {
+    flex: 1;
+    justify-content: flex-start;
+    gap: 28px;
+}
+.menu a {
+    color: #2b5220;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+/* LETRAS BRANCAS DO TITULO PRINCIPAL */
+body > h1,
+body > p {
+    color: #ffffff;
+}
+
+/* CABEÇALHO FIXO NA TELA */
+.cabecalho {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #f4f1e8;
+}
+
+/* CABEÇALHO FIXO NA TELA */
+.cabecalho {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #f4f1e8;
+}
+/* FUNDO BEGE NA SEÇÃO DE CONTEÚDOS */
+.blog {
+    background-color: #f4f1e8;
+}
+
+/* AJUSTE DO TITULO PRINCIPAL */
+body > h1 {
+    background-color: #2b5220;
+    color: #ffffff;
+    font-size: 34px;
+    padding: 22px 5% 5px;
+    margin: 0;
+}
+body > p {
+    background-color: #2b5220;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 5px 5% 22px;
+    margin: 0;
+}
+
+/* CARDS DAS SEGURADORAS PARCEIRAS */
+/* CARDS DAS SEGURADORAS */
+.cards-parceiros {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: nowrap;
+}
+.card-parceiro {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 500px;
+    background-color: #f4f1e8;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+    border-top: 5px solid #66e036;
+}
+.card-parceiro:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.logo-parceiro {
+    color: #2b5220;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.card-parceiro p {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* AUMENTAR LETRAS DO RODAPE */
+.logo-rodape {
+    font-size: 34px;
+}
+.coluna-rodape h3 {
+    font-size: 24px;
+}
+.coluna-rodape p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+.coluna-rodape a {
+    font-size: 18px;
+}
+.direitos-rodape p {
+    font-size: 16px;
+}
+
+/* AJUSTES DOS CARDS E RODAPE NO CELULAR */
+
+@media (max-width: 768px) {
+.cards-parceiros {
+    flex-direction: column;
+}
+.card-parceiro {
+    width: 100%;
+    max-width: 100%;
+}
+.coluna-rodape h3 {
+    font-size: 21px;
+    }
+.coluna-rodape p,
+.coluna-rodape a {
+        font-size: 16px;
+}
+body > h1 {
+    font-size: 27px;
+}
+}
+
+/* AUMENTAR LETRAS DO QUADRADO FALE CONOSCO */
+.informacoes-contato h3 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+.informacoes-contato p {
+    font-size: 23px;
+    line-height: 1.8;
+}
+
+.informacoes-contato h4 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+/* LOGOS DAS SEGURADORAS PARCEIRAS */
+.imagem-parceiro {
+    width: 100%;
+    max-width: 290px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 25px;
+}
+
+/* LINKS DAS EMPRESAS PARCEIRAS */
+.link-parceiro {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+}
+.link-parceiro:hover .logo-parceiro {
+    color: #64ab48;
+}
+.link-parceiro:hover {
+    cursor: pointer;
+}
+
+.conteudo-card a:hover,
+.conteudo-empresa a:hover,
+.conteudo-blog a:hover {
+    transform: translateY(-3px);
+}
+
+
+/* MENU RESPONSIVO PARA CELULAR */
+@media (max-width: 768px) {
+
+.container-cabecalho {
+    position: relative;
+    justify-content: space-between;
+    gap: 15px;
+}
+.logo img {
+    width: 130px;
+}
+.botao-menu {
+    display: block;
+    background-color: #2b5220;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    font-size: 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;   
+
+    background-color: #f4f1e8;
+    padding: 25px;
+
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    z-index: 1001;
+}
+.menu.ativo {
+    display: flex;
+}
+.menu a {
+    color: #2b5220;
+    font-size: 17px;
+}
+.cards-seguros {
+    grid-template-columns: 1fr;
+}
+.cards-empresas {
+    grid-template-columns: 1fr;
+}
+.cards-blog {
+    flex-direction: column;
+}
+.card-blog {
+    width: 100%;
+ }
+.cards-parceiros {
+    flex-direction: column;
+}
+.card-parceiro {
+    width: 100%;
+}
+.conteudo-contato {
+    flex-direction: column;
+}
+.informacoes-contato,
+.formulario-contato {
+    width: 100%;
+}
+}
+
+
+/* ================================= */
+/* AJUSTES DE TAMANHO DOS TEXTOS */
+/* ================================= */
+
+/* 1 - QUEM SOMOS */
+
+.texto-quem-somos p {
+    font-size: 25px;
+    line-height: 1.9;
+}
+
+.texto-quem-somos h3 {
+    font-size: 28px;
+}
+
+
+/* 2 - CABEÇALHO */
+
+.logo img {
+    width: 235px;
+    height: auto;
+}
+
+.menu a {
+    font-size: 21px;
+}
+
+
+/* 3 - CONTEÚDOS PARA VOCÊ */
+
+/* Categoria pequena */
+.categoria-blog {
+    font-size: 16px;
+}
+
+/* Título dos conteúdos */
+.conteudo-blog h3 {
+    font-size: 27px;
+    line-height: 1.4;
+}
+
+/* Descrição dos conteúdos */
+.conteudo-blog p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+/* Saiba mais */
+.conteudo-blog a {
+    font-size: 17px;
+}
+
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 768px) {
+
+/* Quem somos */
+.texto-quem-somos p {
+    font-size: 18px;
+}
+
+/* Logo */
+.logo img {
+    width: 130px;
+}
+
+/* Menu */
+.menu a {
+    font-size: 17px;
+}
+
+/* Conteúdos */
+.categoria-blog {
+    font-size: 14px;
+}
+.conteudo-blog h3 {
+    font-size: 22px;
+}
+.conteudo-blog p {
+    font-size: 16px;
+}
+
+.conteudo-blog a {
+    font-size: 15px;
+}
+}
+
+/* CORREÇÃO DA SEÇÃO QUEM SOMOS */
+.quem-somos {
+    padding: 70px 6%;
+    background-color: #f4f1e8;
+}
+.container-quem-somos {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+/* TEXTO */
+.texto-quem-somos {
+    width: 100%;
+    min-width: 0;
+}
+.texto-quem-somos .subtitulo {
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+.texto-quem-somos h2 {
+    font-size: 42px;
+    margin: 10px 0 20px;
+}
+.texto-quem-somos p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+.texto-quem-somos h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+/* BOTÃO */
+.botao-quem-somos {
+    display: inline-block;
+    padding: 13px 25px;
+    margin-top: 10px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+/* IMAGEM */
+.imagem-quem-somos {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+}
+.imagem-quem-somos img {
+    width: 100%;
+    max-width: 560px;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+@media (max-width: 768px) {
+.container-quem-somos {
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.texto-quem-somos h2 {
+    font-size: 34px;
+}
+.texto-quem-somos p {
+    font-size: 17px;
+}
+.imagem-quem-somos img {
+    max-width: 100%;
+    height: auto;
+}
+}
+
+
+/* CORREÇÃO DEFINITIVA - QUEM SOMOS */
+.quem-somos {
+    width: 100%;
+    padding: 70px 5%;
+}
+.container-quem-somos {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: center;
+    gap: 45px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.texto-quem-somos {
+    width: 100%;
+    min-width: 0;
+}
+.texto-quem-somos h2 {
+    font-size: 42px;
+}
+.texto-quem-somos p {
+    font-size: 17px;
+    line-height: 1.7;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+.imagem-quem-somos {
+    width: 100%;
+    min-width: 0;
+}
+.imagem-quem-somos img {
+    width: 100%;
+    max-width: 550px;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+@media (max-width: 768px) {
+.container-quem-somos {
+    grid-template-columns: 1fr;
+}
+.imagem-quem-somos img {
+    height: auto;
+}
+}
+
+/* AJUSTES DOS CARDS - SEGUROS PARA VOCE */
+.cards-seguros {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 25px;
+}
+.card-seguro {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.card-seguro img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.conteudo-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 22px;
+}
+.conteudo-card h3 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    min-height: 62px;
+}
+.conteudo-card p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.conteudo-card a {
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
+    padding: 12px 15px;
+    font-size: 15px;
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+.cards-seguros {
+    grid-template-columns: 1fr;
+}
+.conteudo-card h3 {
+    min-height: auto;
+}
+}
+
+/* AJUSTES DOS CARDS - SEGUROS EMPRESARIAIS */
+.cards-empresas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    align-items: stretch;
+    gap: 25px;
+}
+.card-empresa {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.card-empresa img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.conteudo-empresa {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 22px;
+}
+.conteudo-empresa h3 {
+    font-size: 25px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    min-height: 70px;
+}
+.conteudo-empresa p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.conteudo-empresa a {
+    width: 100%;
+    text-align: center;
+    margin-top: auto;
+    padding: 12px 15px;
+    font-size: 15px;
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+.cards-empresas {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+}
+.conteudo-empresa h3 {
+    min-height: auto;
+}
+}
+
+
+/* AUMENTAR LETRAS DAS 5 SEÇÕES DO SITE */
+/* 1 - CABEÇALHO */
+.menu a {
+    font-size: 21px;
+}
+/* 2 - SEGUROS PARA VOCÊ */
+.conteudo-card h3 {
+    font-size: 24px;
+}
+.conteudo-card p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+.conteudo-card a {
+    font-size: 17px;
+}
+.titulo-seguros span {
+    font-size: 30px;
+}
+.titulo-seguros h2 {
+    font-size: 47px;
+}
+.titulo-seguros p {
+    font-size: 24px;
+}
+/* 3 - SEGUROS PARA EMPRESAS */
+.conteudo-empresa h3 {
+    font-size: 27px;
+}
+.conteudo-empresa p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+.conteudo-empresa a {
+    font-size: 17px;
+}
+.titulo-empresas span {
+    font-size: 34px;
+}
+.titulo-empresas h2 {
+    font-size: 29px;
+}
+.titulo-empresas p {
+    font-size: 21px;
+}
+
+/* 4 - PARCEIROS */
+.logo-parceiro {
+    font-size: 34px;
+}
+.card-parceiro p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+.titulo-parceiros span {
+    font-size: 37px;
+}
+.titulo-parceiros h2 {
+    font-size: 32px;
+}
+.titulo-parceiros p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* 5 - CONTEÚDOS PARA VOCÊ */
+.categoria-blog {
+    font-size: 17px;
+}
+.conteudo-blog h3 {
+    font-size: 29px;
+    line-height: 1.4;
+}
+.conteudo-blog p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+.conteudo-blog a {
+    font-size: 18px;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 768px) {
+.menu a {
+    font-size: 17px;
+}
+.conteudo-card h3,
+.conteudo-empresa h3 {
+    font-size: 22px;
+}
+.conteudo-card p,
+.conteudo-empresa p,
+.card-parceiro p,
+.conteudo-blog p {
+    font-size: 17px;
+}
+.titulo-seguros h2 {
+    font-size: 34px;
+}
+.titulo-empresas span,
+.titulo-parceiros span {
+    font-size: 26px;
+}
+.titulo-blog h2 {
+    font-size: 25px;
+}
+.conteudo-blog h3 {
+    font-size: 23px;
+}
+}
+
+/* 1 - CABEÇALHO MAIS CENTRALIZADO */
+.container-cabecalho {
+    max-width: 1300px;
+    justify-content: center;
+    gap: 60px;
+}
+.logo img {
+    width: 200px;
+}
+.menu {
+    flex: none;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* 2 - BOTÃO WHATSAPP MAIOR */
+.botao-whatsapp {
+    right: 25px;
+    bottom: 25px;
+    padding: 18px 32px;
+    font-size: 22px;
+    border-radius: 60px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* 3 - PARCEIROS - LETRAS MAIORES */
+.titulo-parceiros span {
+    font-size: 42px;
+}
+.titulo-parceiros h2 {
+    font-size: 38px;
+}
+.titulo-parceiros p {
+    font-size: 23px;
+    line-height: 1.8;
+    max-width: 950px;
+}
+.logo-parceiro {
+    font-size: 38px;
+}
+.card-parceiro p {
+    font-size: 22px;
+    line-height: 1.8;
+}
+.imagem-parceiro {
+    max-width: 330px;
+    height: 170px;
+}
+
+/* 4 - QUEM SOMOS - AUMENTAR UM POUCO */
+.texto-quem-somos .subtitulo {
+    font-size: 21px;
+}
+.texto-quem-somos h2 {
+    font-size: 48px;
+}
+.texto-quem-somos p {
+    font-size: 19px;
+    line-height: 1.8;
+}
+.texto-quem-somos h3 {
+    font-size: 26px;
+}
+.botao-quem-somos {
+    font-size: 17px;
+    padding: 15px 30px;
+}
+
+/* QUEM SOMOS - LETRAS MAIORES E IMAGEM MAIS ALTA */
+.texto-quem-somos .subtitulo {
+    font-size: 22px;
+}
+.texto-quem-somos h2 {
+    font-size: 50px;
+}
+.texto-quem-somos p {
+    font-size: 20px;
+    line-height: 1.85;
+}
+.texto-quem-somos h3 {
+    font-size: 27px;
+}
+.botao-quem-somos {
+    font-size: 18px;
+    padding: 16px 32px;
+}
+
+/* IMAGEM MAIS ALTA */
+.imagem-quem-somos img {
+    width: 100%;
+    max-width: 580px;
+    height: 560px;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .imagem-quem-somos img {
+        height: auto;
+        max-width: 100%;
+    }
+    .texto-quem-somos h2 {
+        font-size: 36px;
+    }
+    .texto-quem-somos p {
+        font-size: 18px;
+    }
+}
+
+/*CORREÇÃO FINAL PARA CELULAR*/
+@media (max-width: 768px) {
+/* PARCEIROS: um card embaixo do outro */
+.cards-parceiros {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    gap: 20px;
+}
+.card-parceiro {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    padding: 25px;
+}
+.titulo-parceiros span {
+    font-size: 24px;
+}
+.titulo-parceiros h2 {
+    font-size: 26px;
+}
+.titulo-parceiros p {
+    font-size: 17px;
+}
+.logo-parceiro {
+    font-size: 28px;
+}
+.card-parceiro p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+.imagem-parceiro {
+    max-width: 220px;
+    height: 110px;
+}
+
+/* CONTATO: letras menores e e-mail que quebra linha */
+.conteudo-contato {
+    flex-direction: column;
+}
+.informacoes-contato,
+.formulario-contato {
+    width: 100%;
+    min-width: 0;
+    padding: 25px;
+}
+.informacoes-contato h3 {
+    font-size: 26px;
+}
+.informacoes-contato p {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+.informacoes-contato h4 {
+font-size: 20px;
+}
+.formulario-contato h3 {
+    font-size: 24px;
+}
+
+/* BOTÃO WHATSAPP MENOR NO CELULAR */
+.botao-whatsapp {
+    right: 15px;
+    bottom: 15px;
+    padding: 12px 20px;
+    font-size: 17px;
+}
+}
